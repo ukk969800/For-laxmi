@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Propose Day – Laxmi ❤️</title>
+
+<style>
+    body {
+        background: #0d1117;
+        color: #c9d1d9;
+        font-family: "Courier New", monospace;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+
+    .terminal {
+        width: 90%;
+        max-width: 800px;
+        background: #161b22;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 0 30px rgba(255, 105, 180, 0.3);
+    }
+
+    .line {
+        opacity: 0;
+        animation: fadeIn 0.6s forwards;
+    }
+
+    @keyframes fadeIn {
+        to { opacity: 1; }
+    }
+
+    .pink { color: #ff79c6; }
+    .green { color: #7ee787; }
+    .blue { color: #79c0ff; }
+    .yellow { color: #f2cc60; }
+
+    .final {
+        margin-top: 30px;
+        text-align: center;
+        font-size: 40px;
+        color: #ff4d6d;
+        animation: heartbeat 1.5s infinite;
+    }
+
+    @keyframes heartbeat {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.1); }
+    }
+
+    .signature {
+        margin-top: 20px;
+        text-align: right;
+        color: #a5d6ff;
+        font-size: 18px;
+    }
+</style>
+</head>
+
+<body>
+<div class="terminal" id="terminal"></div>
+
+<script>
+const lines = [
+    "// Propose Day Special 💖",
+    "",
+    "const girl = 'Laxmi';",
+    "const boy = 'Krishna';",
+    "",
+    "// Feelings loading...",
+    "",
+    "let care = true;",
+    "let respect = true;",
+    "let understanding = true;",
+    "",
+    "// Promise block",
+    "",
+    "function lifePromise() {",
+    "  return 'I will support you emotionally and morally';",
+    "}",
+    "",
+    "function forever() {",
+    "  return 'No matter how bad situations are, I will never leave your hand';",
+    "}",
+    "",
+    "// Gentle proposal 💐",
+    "",
+    "if (Laxmi feels comfortable) {",
+    "  console.log('I want to be a part of your life');",
+    "}",
+    "",
+    "// Happy Propose Day 💖"
+];
+
+const terminal = document.getElementById("terminal");
+
+lines.forEach((line, index) => {
+    setTimeout(() => {
+        const div = document.createElement("div");
+        div.className = "line";
+        div.innerText = line;
+        terminal.appendChild(div);
+    }, index * 600);
+});
+
+setTimeout(() => {
+    const final = document.createElement("div");
+    final.className = "final";
+    final.innerText = "LOVE YOU LAXMI ❤️";
+    terminal.appendChild(final);
+
+    const sign = document.createElement("div");
+    sign.className = "signature";
+    sign.innerText = "— Krishna";
+    terminal.appendChild(sign);
+}, lines.length * 600 + 1000);
+</script>
+
+</body>
+</html>
